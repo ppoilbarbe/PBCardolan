@@ -8,6 +8,12 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.11] - 2026-10-04
+
+### Added
+- `html/.well-known/org.flathub.VerifiedApps.txt`: Flathub website-verification file for the `net.cardolan.PBRenamer` app id, served under the `cardolan.net` domain (one token per line, `#` comments). Currently holds a placeholder all-zero UUID; replace it with the real token shown on the app's Flathub verification page before verification is triggered.
+- `html/.well-known/.htaccess`: `Options -Indexes` to forbid any directory listing under `/.well-known/` (only exact file paths resolve, everything else returns 403), `Require all denied` on `.ht*`, and `ForceType text/plain` on the verification file. Requires the host to allow `AllowOverride Options`; if it does not, Apache will 500 and this needs a server-level `<Directory>` block instead.
+
 ### Changed
 - `html/css/praetorians.css`: `.Praetorians-disk:hover` now caps the enlarged size at `min(1024px, 50vw)` instead of a flat `1024px`, so it no longer overflows the viewport width on narrower screens.
 - Dev environment migrated from Conda to [pixi](https://pixi.sh): `environment.yml` replaced by `pixi.toml`/`pixi.lock` (PHP, gh, Python, ImageMagick, `linux-64` only — no CI on this repo). `Makefile`'s `CONDA_RUN` now runs `pixi run` (auto-installs the `pixi` binary itself if absent), and `venv`/`venv-update` now call `pixi install`/`pixi update`.

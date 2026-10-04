@@ -1,0 +1,5 @@
+# One Flathub verification token per line. Lines beginning with '#' are ignored.
+# Replace the placeholder below with the real token from the app's Flathub
+# verification page before triggering verification.
+# net.cardolan.PBRenamer
+00000000-0000-0000-0000-000000000000

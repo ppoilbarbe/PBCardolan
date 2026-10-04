@@ -39,6 +39,7 @@ ICONS = {
     "pbcardolan-full.png":         {"src": "cardolan/cardolan.png",               "resize": None},
     "pbcardolan.png":              {"src": "cardolan/cardolan.png",               "resize": "128x128>"},
     "pbicons.png":                 {"src": "programs/pbicons.png",                "resize": "128x128>"},
+    "pbnightingale.png":           {"src": "programs/pbnightingale.png",          "resize": "128x128>"},
     "pbpicat.png":                 {"src": "programs/pbpicat-full.png",           "resize": "128x128>"},
     "pbprompt.png":                {"src": "programs/pbprompt-full.png",          "resize": "128x128>"},
     "pbrecipe.png":                {"src": "programs/pbrecipe-128x128.png",       "resize": "128x128>"},

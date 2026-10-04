@@ -1,0 +1,17 @@
+# /.well-known/ : ne sert que des fichiers dont l'adresse exacte est connue.
+#
+# Aucun listing de répertoire (ni pour /.well-known/ ni pour ses
+# sous-dossiers) : une requete sur un dossier renvoie 403, seuls les
+# chemins de fichiers complets aboutissent.
+Options -Indexes
+
+# Ne jamais servir les fichiers de configuration Apache eux-memes.
+<FilesMatch "^\.ht">
+    Require all denied
+</FilesMatch>
+
+# Flathub lit le jeton de verification comme du texte brut (deja le cas pour
+# un .txt via mime.types ; explicite ici par securite).
+<Files "org.flathub.VerifiedApps.txt">
+    ForceType text/plain
+</Files>

@@ -1,6 +1,7 @@
 # Téléchargement des programmes.
 Telecharge>PBRenamer
 Telecharge>PBPicat
+Telecharge>PBNightingale
 Telecharge>PBRegisterActivity
 Telecharge>PBDarkTemplate
 Telecharge>PBPrompt
@@ -12,7 +13,7 @@ Telecharge>PBIcons
 
 PBRenamer.Fichier>https://github.com/ppoilbarbe/PBRenamer
 PBRenamer.Texte>PBRenamer
-PBRenamer.Langues>us de fr es it ru vi cn
+PBRenamer.Langues>cn es de fr it ru us vi
 PBRenamer.Systeme>L M W
 PBRenamer.Image>pbrenamer.png
 PBRenamer.Titre>PBRenamer: Évolution de pyrenamer
@@ -28,13 +29,13 @@ PBRenamer.Compter>0
 
 PBPicat.Fichier>https://github.com/ppoilbarbe/PBPicat
 PBPicat.Texte>PBPicat
-PBPicat.Langues>us de fr es it ru vi cn
+PBPicat.Langues>cn es de fr it ru us vi
 PBPicat.Systeme>L M W
 PBPicat.Image>pbpicat.png
 PBPicat.Titre>PBPicat: Un catalogueur d'images (Picture Calalog) et vidéos.
 PBPicat.Description>Ce programme permet le cataloguage d'images (Picture Catalog)
 PBPicat.Description>et de vidéos avec leur fichiers sidecar associés en les
-PBPicat.Description>renommant dans une arbrorescence dédiée dont la structure
+PBPicat.Description>renommant dans une arborescence dédiée dont la structure
 PBPicat.Description>est représentée par un modèle (voir le fichier
 PBPicat.Description><a href="https://github.com/ppoilbarbe/PBPicat/blob/main/README.md">README</a>
 PBPicat.Description>pour plus de détails).
@@ -44,6 +45,30 @@ PBPicat.Description>pour récupérer les exécutables.
 PBPicat.Description>
 PBPicat.Version>
 PBPicat.Compter>0
+
+PBNightingale.Fichier>https://github.com/ppoilbarbe/PBNightingale
+PBNightingale.Texte>PBNightingale
+PBNightingale.Langues>cn es de fr it ru us vi
+PBNightingale.Systeme>L M W
+PBNightingale.Image>pbnightingale.png
+PBNightingale.Titre>PBNightingale: Un (autre) outil de gestion de clefs GPG.
+PBNightingale.Description>Ce programme permet la gestion simplifiée de clefs GPG via
+PBNightingale.Description>une interface graphique.
+PBNightingale.Description>La présentation  est simplfiée tout en étant assez complète et
+PBNightingale.Description>les actions identifiées par des menus et des boutons.
+PBNightingale.Description>Une aide interactive est présente sur chaque élément graphique.
+PBNightingale.Description>(Voir
+PBNightingale.Description><a href="https://github.com/ppoilbarbe/PBNightingale/blob/main/README.md">README</a>
+PBNightingale.Description>pour plus de détails, en anglais).
+PBNightingale.Description>
+PBNightingale.Description>Voir <a href="https://github.com/ppoilbarbe/PBNightingale/releases">les releases</a>
+PBNightingale.Description>pour récupérer les exécutables.
+PBNightingale.Description>
+PBNightingale.Description><i><b>Note : Nightingale</b>, en anglais c'est un rossignol (l'oiseau)
+PBNightingale.Description>mais en argot français, un rossignol c'est aussi un passe-partout ou
+PBNightingale.Description>un outil pour crocheter les serrures.</i>
+PBNightingale.Version>
+PBNightingale.Compter>0
 
 PBRegisterActivity.Fichier>https://github.com/ppoilbarbe/PBRegisterActivity
 PBRegisterActivity.Texte>PBRegisterActivity
@@ -64,7 +89,7 @@ PBRegisterActivity.Compter>0
 
 PBDarkTemplate.Fichier>https://github.com/ppoilbarbe/PBDarkTemplate
 PBDarkTemplate.Texte>PBDarkTemplate
-PBDarkTemplate.Langues>us de fr es it ru vi cn
+PBDarkTemplate.Langues>cn es de fr it ru us vi
 PBDarkTemplate.Systeme>L M W
 PBDarkTemplate.Image>pbdarktemplate.png
 PBDarkTemplate.Titre>PBDarkTemplate: Modèle pour <a href="https://www.tinymediamanager.org">tinyMediaManager</a>
@@ -83,7 +108,7 @@ PBDarkTemplate.Compter>0
 
 PBPrompt.Fichier>https://github.com/ppoilbarbe/PBPrompt
 PBPrompt.Texte>PBPrompt
-PBPrompt.Langues>us de fr es it ru vi cn
+PBPrompt.Langues>cn es de fr it ru us vi
 PBPrompt.Systeme>L M W
 PBPrompt.Image>pbprompt.png
 PBPrompt.Titre>PBPrompt: Enregistrement de prompt d'IA
@@ -144,8 +169,7 @@ PBRecipe.Description>
 PBRecipe.Description>Voir <a href="https://github.com/ppoilbarbe/PBRecipe/releases">les releases</a>
 PBRecipe.Description>pour récupérer les exécutables.
 PBRecipe.Description>
-PBRecipe.Description>Ce programme sert à gérer les recettes de cuisine et les cocktails de ce site
-PBRecipe.Description>(ou ne va pas tarder à le faire).
+PBRecipe.Description>Ce programme sert à gérer les recettes de cuisine et les cocktails de ce site.
 PBRecipe.Version>
 PBRecipe.Compter>0
 
