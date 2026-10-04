@@ -7,16 +7,16 @@ pour l'explication du blason).
 
 ## Contenu du site
 
-- **Accueil** (`/`) — page de garde.
-- **Mah-Jong** (`/mahjong/`) — informations sur le jeu.
-- **Cocktails** (`/cocktails/`) — recueil de recettes de cocktails.
-- **Recettes** (`/recettes/`) — recueil de recettes de cuisine.
-- **Téléchargements** (`/download/`) — programmes maison à récupérer.
-- **Liens** (`/links/`) — liens externes.
-- **Blason** (`/blason/`) — présentation et explication du blason de Cardolan.
-- **Licence** (`/licence/`) — conditions de licence du site (CC BY-NC-SA 4.0).
+- **Accueil** (`/`) : page de garde.
+- **Mah-Jong** (`/mahjong/`) : informations sur le jeu.
+- **Cocktails** (`/cocktails/`) : recueil de recettes de cocktails.
+- **Recettes** (`/recettes/`) : recueil de recettes de cuisine.
+- **Téléchargements** (`/download/`) : programmes maison à récupérer.
+- **Liens** (`/links/`) : liens externes.
+- **Blason** (`/blason/`) : présentation et explication du blason de Cardolan.
+- **Licence** (`/licence/`) : conditions de licence du site (CC BY-NC-SA 4.0).
 
-## Sous-sites — PBRecipe
+## Sous-sites : PBRecipe
 
 Les sections **Cocktails** et **Recettes** sont propulsées par
 [PBRecipe](https://github.com/ppoilbarbe/PBRecipe), un moteur de gestion de
@@ -25,13 +25,13 @@ YAML) développé dans un dépôt séparé. Elles sont intégrées à Cardolan v
 shim `html/include/recipe_integration.lib.php`, qui leur fournit l'en-tête,
 le pied de page et la charte graphique communs au reste du site.
 
-## Easter egg — π / Prétoriens
+## Easter egg : π / Prétoriens
 
-Un clin d'œil à la version originale du site (1999) : l'ancien script
+Un clin d'œil à la version originale du site (1999) : l'ancien script
 `html/jscript/pi.js` affichait déjà un logo flottant sur la page d'accueil,
 mais son implémentation reposait sur des API de navigateur (`document.layers`,
-`document.all`) abandonnées depuis longtemps — il ne fonctionnait donc plus
-depuis des années. L'idée a été reprise et proprement réimplémentée : sur la
+`document.all`) abandonnées depuis longtemps, si bien qu'il ne fonctionnait plus
+depuis des années. L'idée a été reprise et proprement réimplémentée : sur la
 page d'accueil, l'image `pi.png` apparaît discrètement en bas à droite à
 chaque chargement, puis disparaît au bout de 5 secondes (animation CSS pure,
 sans JavaScript pour le minutage). Un Ctrl/Cmd+clic dessus pendant ce court
@@ -46,11 +46,11 @@ transposée au vocabulaire de la surveillance informatique. La signature finale
 est accompagnée de `praetorians-watcher.png`, l'icône du programme
 [PBRegisterActivity](https://github.com/ppoilbarbe/PBRegisterActivity)
 réutilisée ici pour son œil rouge évoquant HAL 9000 (*2001, l'Odyssée de
-l'espace*) — un clin d'œil à l'auto-surveillance.
+l'espace*), un clin d'œil à l'auto-surveillance.
 
 ## Développement
 
-Le projet utilise un `Makefile` pour les tâches courantes :
+Le projet utilise un `Makefile` pour les tâches courantes :
 
 ```sh
 make help          # liste des cibles disponibles
@@ -65,13 +65,13 @@ make deploy        # déploie le site sur le serveur
 ### Dépendances
 
 - **PHP**, **gh** (GitHub CLI), **Python 3** (bibliothèque standard
-  uniquement, aucun paquet à installer) et **ImageMagick** (`convert`) :
+  uniquement, aucun paquet à installer) et **ImageMagick** (`convert`) :
   installés via `make venv` (environnement [pixi](https://pixi.sh) local au
-  projet, voir `pixi.toml`) — `make venv` installe aussi `pixi` lui-même si
-  absent. Python et ImageMagick sont utilisés par `tools/update_icons.py`
+  projet, voir `pixi.toml`). La cible `make venv` installe aussi `pixi` lui-même
+  si absent. Python et ImageMagick sont utilisés par `tools/update_icons.py`
   (cible `make update-icons`) et par la cible `make favicon`
   (redimensionnement des icônes).
-- **sitecopy** : requis pour `make deploy`.
+- **sitecopy** : requis pour `make deploy`.
 
 ## Licence
 
@@ -81,4 +81,4 @@ Le code source (HTML/site), les contenus textuels (recettes de cuisine, de
 cocktails et autres contenus éditoriaux) et les images/icônes de ce site sont
 sous licence [CC BY-NC-SA 4.0](LICENSE).
 
-Contact : webmaster@cardolan.net
+Contact : webmaster@cardolan.net
