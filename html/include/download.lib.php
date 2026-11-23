@@ -6,7 +6,7 @@ require_once includePath('params.lib.php');
 require_once includePath('base.lib.php');
 
 // Maps single-letter OS codes (as used in data files) to display names.
-const OS_NAMES = ['W' => 'Windows', 'L' => 'Linux', 'M' => 'MacOS'];
+const OS_NAMES = ['W' => 'Windows', 'L' => 'Linux', 'M' => 'MacOS', 'A' => 'Android'];
 
 // Wraps bare URLs in <a> tags, leaving already-linked URLs untouched.
 function autoLinkUrls(string $text): string

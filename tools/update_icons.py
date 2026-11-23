@@ -23,7 +23,9 @@ REPO = "ppoilbarbe/PBIcons"
 BRANCH = os.environ.get("PBICONS_BRANCH", "main")
 # The repository stores its images via Git LFS: raw.githubusercontent.com only
 # returns the LFS pointer, media.githubusercontent.com must be used instead.
-RAW_BASE = f"https://media.githubusercontent.com/media/{REPO}/{BRANCH}"
+# Files are fetched by commit SHA rather than branch name: the CDN caches
+# branch URLs (including 404s for freshly pushed files) for several minutes.
+MEDIA_BASE = f"https://media.githubusercontent.com/media/{REPO}"
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEST_DIR = SCRIPT_DIR.parent / "html" / "images"
@@ -39,6 +41,7 @@ ICONS = {
     "pbcardolan-full.png":         {"src": "cardolan/cardolan.png",               "resize": None},
     "pbcardolan.png":              {"src": "cardolan/cardolan.png",               "resize": "128x128>"},
     "pbicons.png":                 {"src": "programs/pbicons.png",                "resize": "128x128>"},
+    "pbill.png":                   {"src": "programs/pbill-android.png",          "resize": "128x128>"},
     "pbnightingale.png":           {"src": "programs/pbnightingale.png",          "resize": "128x128>"},
     "pbpicat.png":                 {"src": "programs/pbpicat-full.png",           "resize": "128x128>"},
     "pbprompt.png":                {"src": "programs/pbprompt-full.png",          "resize": "128x128>"},
@@ -59,6 +62,18 @@ def check_dependencies():
         sys.exit(1)
 
 
+def resolve_commit():
+    """Returns the SHA of the PBIcons commit BRANCH currently points to."""
+    out = subprocess.run(
+        ["git", "ls-remote", f"https://github.com/{REPO}.git", f"refs/heads/{BRANCH}"],
+        check=True, capture_output=True, text=True,
+    ).stdout.split()
+    if not out:
+        print(f"Error: branch '{BRANCH}' not found in {REPO}.", file=sys.stderr)
+        sys.exit(1)
+    return out[0]
+
+
 def sha256sum(path):
     digest = hashlib.sha256()
     with open(path, "rb") as f:
@@ -70,13 +85,15 @@ def sha256sum(path):
 def main():
     check_dependencies()
 
+    commit = resolve_commit()
+    print(f"Using {REPO}@{BRANCH} ({commit[:12]})")
     updated = 0
 
     with tempfile.TemporaryDirectory() as tmp:
         for dest_name, icon in ICONS.items():
             src = icon["src"]
             resize = icon["resize"]
-            url = f"{RAW_BASE}/{src}"
+            url = f"{MEDIA_BASE}/{commit}/{src}"
             tmp_file = Path(tmp) / Path(src).name
             dest_file = DEST_DIR / dest_name
             hash_file = dest_file.with_name(dest_file.name + ".sha256")

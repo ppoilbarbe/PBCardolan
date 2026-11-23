@@ -9,11 +9,12 @@ Telecharge>PBoule
 Telecharge>PBRecipe
 Telecharge>PBCardolan
 Telecharge>PBIcons
+Telecharge>PBill
 
 
 PBRenamer.Fichier>https://github.com/ppoilbarbe/PBRenamer
 PBRenamer.Texte>PBRenamer
-PBRenamer.Langues>cn es de fr it ru us vi
+PBRenamer.Langues>cn es de fr it ru us vn
 PBRenamer.Systeme>L M W
 PBRenamer.Image>pbrenamer.png
 PBRenamer.Titre>PBRenamer: Évolution de pyrenamer
@@ -29,7 +30,7 @@ PBRenamer.Compter>0
 
 PBPicat.Fichier>https://github.com/ppoilbarbe/PBPicat
 PBPicat.Texte>PBPicat
-PBPicat.Langues>cn es de fr it ru us vi
+PBPicat.Langues>cn es de fr it ru us vn
 PBPicat.Systeme>L M W
 PBPicat.Image>pbpicat.png
 PBPicat.Titre>PBPicat: Un catalogueur d'images (Picture Calalog) et vidéos.
@@ -48,7 +49,7 @@ PBPicat.Compter>0
 
 PBNightingale.Fichier>https://github.com/ppoilbarbe/PBNightingale
 PBNightingale.Texte>PBNightingale
-PBNightingale.Langues>cn es de fr it ru us vi
+PBNightingale.Langues>cn es de fr it ru us vn
 PBNightingale.Systeme>L M W
 PBNightingale.Image>pbnightingale.png
 PBNightingale.Titre>PBNightingale: Un (autre) outil de gestion de clefs GPG.
@@ -89,7 +90,7 @@ PBRegisterActivity.Compter>0
 
 PBDarkTemplate.Fichier>https://github.com/ppoilbarbe/PBDarkTemplate
 PBDarkTemplate.Texte>PBDarkTemplate
-PBDarkTemplate.Langues>cn es de fr it ru us vi
+PBDarkTemplate.Langues>cn es de fr it ru us vn
 PBDarkTemplate.Systeme>L M W
 PBDarkTemplate.Image>pbdarktemplate.png
 PBDarkTemplate.Titre>PBDarkTemplate: Modèle pour <a href="https://www.tinymediamanager.org">tinyMediaManager</a>
@@ -108,7 +109,7 @@ PBDarkTemplate.Compter>0
 
 PBPrompt.Fichier>https://github.com/ppoilbarbe/PBPrompt
 PBPrompt.Texte>PBPrompt
-PBPrompt.Langues>cn es de fr it ru us vi
+PBPrompt.Langues>cn es de fr it ru us vn
 PBPrompt.Systeme>L M W
 PBPrompt.Image>pbprompt.png
 PBPrompt.Titre>PBPrompt: Enregistrement de prompt d'IA
@@ -195,4 +196,30 @@ PBIcons.Description>Ces images sont ensuite réutilisées dans mes autres projet
 PBIcons.Description>vectorisée, soit une version réduite (question de place) de l'image « raster ».
 PBIcons.Version>
 PBIcons.Compter>0
+
+PBill.Fichier>https://github.com/ppoilbarbe/PBill
+PBill.Texte>PBill
+PBill.Langues>cn es de fr it ru us vn
+PBill.Systeme>A
+PBill.Image>pbill.png
+PBill.Titre>PBill: Partage de frais
+PBill.Description>Ce dépôt contient le programme PBill, une application Android de
+PBill.Description>partage de frais (pendant des sorties, des vacances...).
+PBill.Description>
+PBill.Description>L'avantage par rapport à d'autres applis est qu'on peut appliquer
+PBill.Description>des poids aux personnes pour qu'elles payent pour plusieurs (2 pour
+PBill.Description>un couple, 1,5 pour un adulte avec enfant, par exemple) ou zéro
+PBill.Description>pour quelqu'un qui ne participe pas aux frais (par défaut ou
+PBill.Description>dépense par dépense). Cela est souvent demandé pour les autres
+PBill.Description>applications de ce type mais jamais réalisé (pourtant pas compliqué).
+PBill.Description>
+PBill.Description>L'autre avantage est que l'application est <b>volontairement simple</b>
+PBill.Description>sans tout le tralala qu'il y a généralement.
+PBill.Description>Aucun compte, aucune connexion réseau, aucune autorisation bizarre
+PBill.Description>(en fait sans autorisation), aucun pistage et rien qui tourne en
+PBill.Description>arrière plan.
+PBill.Description>
+PBill.Description>Et en plus elle vous laisse tranquille: aucune notification.
+PBill.Version>
+PBill.Compter>0
 

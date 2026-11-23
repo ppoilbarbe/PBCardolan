@@ -8,6 +8,18 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.12] - 2026-11-23
+
+### Added
+- `html/include/download.lib.php`: Android OS (code `A`) added to `OS_NAMES`, displayed with the new `html/images/LogoAndroid.png` logo.
+- `html/download/lib/file_download.txt`: PBill (Android expense-sharing app, https://github.com/ppoilbarbe/PBill) added to the downloadable programs.
+- `tools/update_icons.py`: `pbill.png` added to the icons synced from PBIcons (`programs/pbill-android.png`, resized to 128x128).
+
+### Fixed
+- `README.md`: typographical errors corrected.
+- `html/download/lib/file_download.txt`: Vietnamese flag code corrected from `vi` to `vn` (ISO 3166 country code expected by flagcdn.com); `vi` is the language code and showed another flag.
+- `tools/update_icons.py`: icons are now downloaded by commit SHA (resolved with `git ls-remote`) instead of branch name, since `media.githubusercontent.com` caches branch URLs, including 404s for freshly pushed files, for several minutes.
+
 ## [2026.11] - 2026-10-04
 
 ### Added
