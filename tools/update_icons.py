@@ -43,7 +43,6 @@ ICONS = {
     "pbicons.png":                 {"src": "programs/pbicons.png",                "resize": "128x128>"},
     "pbill.png":                   {"src": "programs/pbill-android.png",          "resize": "128x128>"},
     "pbnightingale.png":           {"src": "programs/pbnightingale.png",          "resize": "128x128>"},
-    "pbpicat.png":                 {"src": "programs/pbpicat-full.png",           "resize": "128x128>"},
     "pbprompt.png":                {"src": "programs/pbprompt-full.png",          "resize": "128x128>"},
     "pbrecipe.png":                {"src": "programs/pbrecipe-128x128.png",       "resize": "128x128>"},
     "pbregisteractivity.png":      {"src": "programs/pbregisteractivity.png",     "resize": "128x128>"},

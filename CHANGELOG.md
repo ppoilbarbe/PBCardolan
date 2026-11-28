@@ -8,6 +8,15 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.13] - 2026-11-28
+
+### Changed
+- `html/download/lib/file_download.txt`: downloadable programs reordered (PBPrompt, PBRecipe and PBill moved up).
+- `html/download/lib/file_download.txt`: PBill description reworded (sentences split, "no ads" added, link to the releases page for the APK file, French typography fixed).
+
+### Removed
+- PBPicat removed from the downloadable programs: it is obsolete, its features are now integrated into PBRenamer. Its entry in `html/download/lib/file_download.txt`, its icon `html/images/pbpicat.png` (and `.sha256`) and its sync entry in `tools/update_icons.py` are removed.
+
 ## [2026.12] - 2026-11-23
 
 ### Added

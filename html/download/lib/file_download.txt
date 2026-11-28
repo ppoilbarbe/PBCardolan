@@ -1,15 +1,14 @@
 # Téléchargement des programmes.
 Telecharge>PBRenamer
-Telecharge>PBPicat
 Telecharge>PBNightingale
-Telecharge>PBRegisterActivity
-Telecharge>PBDarkTemplate
 Telecharge>PBPrompt
-Telecharge>PBoule
 Telecharge>PBRecipe
+Telecharge>PBRegisterActivity
+Telecharge>PBill
+Telecharge>PBDarkTemplate
+Telecharge>PBoule
 Telecharge>PBCardolan
 Telecharge>PBIcons
-Telecharge>PBill
 
 
 PBRenamer.Fichier>https://github.com/ppoilbarbe/PBRenamer
@@ -27,25 +26,6 @@ PBRenamer.Description>pour récupérer les exécutables.
 PBRenamer.Description>
 PBRenamer.Version>
 PBRenamer.Compter>0
-
-PBPicat.Fichier>https://github.com/ppoilbarbe/PBPicat
-PBPicat.Texte>PBPicat
-PBPicat.Langues>cn es de fr it ru us vn
-PBPicat.Systeme>L M W
-PBPicat.Image>pbpicat.png
-PBPicat.Titre>PBPicat: Un catalogueur d'images (Picture Calalog) et vidéos.
-PBPicat.Description>Ce programme permet le cataloguage d'images (Picture Catalog)
-PBPicat.Description>et de vidéos avec leur fichiers sidecar associés en les
-PBPicat.Description>renommant dans une arborescence dédiée dont la structure
-PBPicat.Description>est représentée par un modèle (voir le fichier
-PBPicat.Description><a href="https://github.com/ppoilbarbe/PBPicat/blob/main/README.md">README</a>
-PBPicat.Description>pour plus de détails).
-PBPicat.Description>
-PBPicat.Description>Voir <a href="https://github.com/ppoilbarbe/PBPicat/releases">les releases</a>
-PBPicat.Description>pour récupérer les exécutables.
-PBPicat.Description>
-PBPicat.Version>
-PBPicat.Compter>0
 
 PBNightingale.Fichier>https://github.com/ppoilbarbe/PBNightingale
 PBNightingale.Texte>PBNightingale
@@ -206,20 +186,25 @@ PBill.Titre>PBill: Partage de frais
 PBill.Description>Ce dépôt contient le programme PBill, une application Android de
 PBill.Description>partage de frais (pendant des sorties, des vacances...).
 PBill.Description>
-PBill.Description>L'avantage par rapport à d'autres applis est qu'on peut appliquer
-PBill.Description>des poids aux personnes pour qu'elles payent pour plusieurs (2 pour
-PBill.Description>un couple, 1,5 pour un adulte avec enfant, par exemple) ou zéro
-PBill.Description>pour quelqu'un qui ne participe pas aux frais (par défaut ou
-PBill.Description>dépense par dépense). Cela est souvent demandé pour les autres
-PBill.Description>applications de ce type mais jamais réalisé (pourtant pas compliqué).
+PBill.Description>L'avantage par rapport à d'autres applications similaires est
+PBill.Description>qu'on peut appliquer des poids aux personnes pour qu'elles payent
+PBill.Description>pour plusieurs (2 pour un couple, 1,5 pour un adulte avec enfant,
+PBill.Description>par exemple) ou zéro pour quelqu'un qui ne participe pas aux frais
+PBill.Description>(par défaut ou dépense par dépense).
+PBill.Description>
+PBill.Description>Cela est souvent demandé pour les autres applications de ce type
+PBill.Description>mais jamais réalisé (pourtant, ce n'est pas compliqué).
 PBill.Description>
 PBill.Description>L'autre avantage est que l'application est <b>volontairement simple</b>
-PBill.Description>sans tout le tralala qu'il y a généralement.
-PBill.Description>Aucun compte, aucune connexion réseau, aucune autorisation bizarre
-PBill.Description>(en fait sans autorisation), aucun pistage et rien qui tourne en
+PBill.Description>sans tout le tralala qu'il y a généralement :
+PBill.Description>aucune publicité, aucun compte, aucune connexion réseau, aucune autorisation bizarre
+PBill.Description>(en fait sans autorisation spécifique), aucun pistage et rien qui tourne en
 PBill.Description>arrière plan.
 PBill.Description>
-PBill.Description>Et en plus elle vous laisse tranquille: aucune notification.
+PBill.Description>Et en plus elle vous laisse tranquille : aucune notification.
+PBill.Description>
+PBill.Description>Voir <a href="https://github.com/ppoilbarbe/PBill/releases">les releases</a>
+PBill.Description>pour récupérer le fichier APK.
 PBill.Version>
 PBill.Compter>0
 
