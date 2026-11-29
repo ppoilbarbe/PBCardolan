@@ -2,7 +2,7 @@
  * praetorians.css — Mise en forme "incunable" de la page /praetorians/.
  *
  * Lettrines sur les paragraphes du texte, crédo (poème) mis en valeur avec
- * ses sauts de ligne d'origine, signature finale en grande capitale grasse.
+ * ses sauts de ligne d'origine, signature finale en écriture manuscrite.
  */
 
 /* Police des lettrines : sous-ensemble de QT StoryTime Caps limité aux
@@ -15,6 +15,16 @@
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020, U+0041-005A;
+}
+
+/* Police de la signature : Miama (Linus Romer, SIL Open Font License 1.1),
+   écriture cursive couvrant le grec polytonique de « οἱ Πραιτωριανοί ». */
+@font-face {
+  font-family: "Miama";
+  src: url('../fonts/Miama-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* Fond "circuit imprimé" derrière le manuscrit, uniquement sur cette page
@@ -119,9 +129,11 @@
 .Incunable .Signature {
   margin: 0 0 0 auto;
   text-align: right;
-  font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif;
-  font-size: 2.2rem;
-  font-weight: 900;
-  letter-spacing: 0.06em;
+  font-family: "Miama", "Times New Roman", "Liberation Serif", "DejaVu Serif", serif;
+  font-size: 2.6rem;
+  /* Police cursive à graisse unique : pas de gras synthétique ni
+     d'espacement, qui casseraient les liaisons entre les lettres. */
+  font-weight: normal;
+  letter-spacing: normal;
   color: var(--clr-primary);
 }

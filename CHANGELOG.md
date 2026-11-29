@@ -10,7 +10,8 @@ number incremented for each release within that year.
 
 ### Changed
 - `html/css/praetorians.css`: drop caps of the Praetorians page now use the QT StoryTime Caps font (subset limited to capitals A-Z, `html/fonts/QTStoryTimeCapsSubset.ttf`), loaded with `@font-face`; other characters fall back to Georgia. Drop cap size raised from 3.6em to 5em.
-- `html/licence/index.php`: the licence page now states that the QTStoryTimeCaps font (drop caps) is Copyright © 1992 Qualitype.
+- `html/css/praetorians.css`: the signature of the Praetorians page now uses the Miama script font (`html/fonts/Miama-Regular.ttf`, SIL Open Font License 1.1, covers polytonic Greek); synthetic bold and letter spacing removed so the cursive letters stay joined.
+- `html/licence/index.php`: the licence page now states copyright for that the QTStoryTimeCaps font (drop caps), and the Miama font (signature).
 
 ### Fixed
 - `README.md`: the easter egg section no longer says a Ctrl/Cmd+click is needed on `pi.png`; a plain click opens `/praetorians/`.

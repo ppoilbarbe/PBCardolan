@@ -29,6 +29,10 @@ writeLine('<p>Toutes les images et icônes du site sont également mises à disp
 writeLine('<p>La police «&nbsp;QTStoryTimeCaps&nbsp;», utilisée pour les lettrines, '
     . 'est Copyright © 1992 Qualitype.</p>');
 
+writeLine('<p>La police «&nbsp;Miama&nbsp;», utilisée pour la signature de la page des Prétoriens, '
+    . 'est Copyright © 2008-2011 Linus Romer, distribuée sous '
+    . '<a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</p>');
+
 writeLine('<p>Pour toute question, contactez le webmaster : '
     . '<a href="mailto:webmaster@cardolan.net">webmaster@cardolan.net</a>.</p>');
 
