@@ -8,6 +8,16 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+### Changed
+- `html/css/praetorians.css`: drop caps of the Praetorians page now use the QT StoryTime Caps font (subset limited to capitals A-Z, `html/fonts/QTStoryTimeCapsSubset.ttf`), loaded with `@font-face`; other characters fall back to Georgia. Drop cap size raised from 3.6em to 5em.
+- `html/licence/index.php`: the licence page now states that the QTStoryTimeCaps font (drop caps) is Copyright © 1992 Qualitype.
+
+### Fixed
+- `README.md`: the easter egg section no longer says a Ctrl/Cmd+click is needed on `pi.png`; a plain click opens `/praetorians/`.
+
+### Security
+- `html/fonts/.htaccess`: no directory listing for `/fonts/`; only font files (`.ttf`, `.otf`, `.woff`, `.woff2`) can be downloaded, every other file is denied.
+
 ## [2026.14] - 2026-11-29
 
 ### Added

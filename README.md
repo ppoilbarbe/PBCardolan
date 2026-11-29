@@ -34,8 +34,8 @@ mais son implémentation reposait sur des API de navigateur (`document.layers`,
 depuis des années. L'idée a été reprise et proprement réimplémentée : sur la
 page d'accueil, l'image `pi.png` apparaît discrètement en bas à droite à
 chaque chargement, puis disparaît au bout de 5 secondes (animation CSS pure,
-sans JavaScript pour le minutage). Un Ctrl/Cmd+clic dessus pendant ce court
-instant ouvre `/praetorians/`, une page cachée (absente du menu de
+sans JavaScript pour le minutage). Un clic dessus pendant ce court instant
+ouvre `/praetorians/`, une page cachée (absente du menu de
 navigation) mise en forme comme un manuscrit enluminé.
 
 Le thème de la page (surveillance, déduction, traque numérique) fait

@@ -26,6 +26,9 @@ writeLine('<p>Toutes les images et icônes du site sont également mises à disp
     . '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'
     . 'CC BY-NC-SA 4.0</a>.</p>');
 
+writeLine('<p>La police «&nbsp;QTStoryTimeCaps&nbsp;», utilisée pour les lettrines, '
+    . 'est Copyright © 1992 Qualitype.</p>');
+
 writeLine('<p>Pour toute question, contactez le webmaster : '
     . '<a href="mailto:webmaster@cardolan.net">webmaster@cardolan.net</a>.</p>');
 

@@ -1,0 +1,21 @@
+# /fonts/ : ne sert que les fichiers de polices dont l'adresse exacte est
+# connue (chargés par les @font-face des CSS).
+#
+# Aucun listing de répertoire : une requête sur le dossier renvoie 403.
+Options -Indexes
+
+# Tout est refusé par défaut, y compris les fichiers .ht* eux-mêmes...
+<FilesMatch ".">
+    Require all denied
+</FilesMatch>
+
+# ... sauf les fichiers de polices.
+<FilesMatch "^[^.].*\.(ttf|otf|woff|woff2)$">
+    Require all granted
+</FilesMatch>
+
+# Types MIME explicites (absents de certains mime.types).
+AddType font/ttf   .ttf
+AddType font/otf   .otf
+AddType font/woff  .woff
+AddType font/woff2 .woff2

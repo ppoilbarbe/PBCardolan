@@ -5,6 +5,18 @@
  * ses sauts de ligne d'origine, signature finale en grande capitale grasse.
  */
 
+/* Police des lettrines : sous-ensemble de QT StoryTime Caps limité aux
+   majuscules A-Z (et à l'espace). unicode-range évite de demander la police
+   pour d'autres caractères, qui retombent sur la pile de secours. */
+@font-face {
+  font-family: "QTStoryTimeCaps";
+  src: url('../fonts/QTStoryTimeCapsSubset.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020, U+0041-005A;
+}
+
 /* Fond "circuit imprimé" derrière le manuscrit, uniquement sur cette page
    (ciblée via :has(), déjà utilisé ailleurs sur le site, ex. barre.css). */
 .ZoneCentre:has(.Incunable) {
@@ -73,9 +85,9 @@
 .Incunable p:not(.Signature)::first-letter {
   float: left;
   padding: 0.05em 0.09em 0 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.6em;
-  font-weight: bold;
+  font-family: "QTStoryTimeCaps", Georgia, "Times New Roman", serif;
+  font-size: 5em;
+  font-weight: normal;
   line-height: 0.8;
   color: var(--clr-primary);
 }
