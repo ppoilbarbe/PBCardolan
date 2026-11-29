@@ -8,10 +8,14 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.14] - 2026-11-29
+
 ### Added
+- `html/include/download.lib.php`, `html/css/general.css`: when a program is available in more than one language, the flag list is replaced by a "Langues" button that shows the languages (flag and name) in a popup on hover or click; a single language still shows its flag alone, now with the language name as tooltip.
 - `html/download/lib/file_download.txt`: PBoule description now links to the documents generated with the default configuration, published on GitHub Pages (https://ppoilbarbe.github.io/PBoule).
 
 ### Fixed
+- `html/include/base.lib.php`: stylesheet links are now versioned with the file modification time (`?v=<mtime>`), so browsers reload a CSS file after it changes instead of using a stale cached copy.
 - `html/download/lib/file_download.txt`: PBoule releases link corrected (`PBBoule` → `PBoule`), French typography and punctuation fixed in its description.
 
 ## [2026.13] - 2026-11-28

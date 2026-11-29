@@ -25,6 +25,38 @@ function splitMultiValue(array $values): array
     return $result;
 }
 
+// Maps flag codes (ISO 3166 country codes, as used in data files) to language names.
+const LANGUAGE_NAMES = [
+    'cn' => 'Chinois', 'de' => 'Allemand', 'es' => 'Espagnol', 'fr' => 'Français',
+    'it' => 'Italien', 'ru' => 'Russe', 'us' => 'Anglais', 'gb' => 'Anglais',
+    'vn' => 'Vietnamien',
+];
+
+/**
+ * Renders the available languages: a single flag when there is only one,
+ * otherwise a "Langues" button showing the flag list in a popup on hover or click.
+ *
+ * @param string[] $codes Flag codes (ISO 3166 country codes).
+ */
+function renderLanguages(array $codes)
+{
+    $flag = function ($code) {
+        $name = htmlspecialchars(LANGUAGE_NAMES[strtolower($code)] ?? $code);
+        return '<img src="' . flagUrl($code) . '" border=0 alt="' . $name . '" title="' . $name . '">';
+    };
+    if (count($codes) === 0) return;
+    if (count($codes) === 1) {
+        writeLine($flag($codes[0]));
+        return;
+    }
+    writeLine('<span class="Langues"><button type="button">Langues</button><ul>');
+    foreach ($codes as $code) {
+        $name = htmlspecialchars(LANGUAGE_NAMES[strtolower($code)] ?? $code);
+        writeLine('<li>' . $flag($code) . ' ' . $name . '</li>');
+    }
+    writeLine('</ul></span>');
+}
+
 /**
  * Renders the rows of a download table for a single param file.
  * Intended to be called from within a <TABLE> context.
@@ -63,9 +95,7 @@ function renderDownloadRows($paramFile)
                 $osName = OS_NAMES[strtoupper($osCode)] ?? '';
                 if ($osName) writeLine(imageLink('', 'Logo' . $osName . '.png', $osName));
             }
-            foreach (splitMultiValue($data[$key . '.LANGUES'] ?? []) as $langCode) {
-                writeLine('<img src="' . flagUrl($langCode) . '" border=0>');
-            }
+            renderLanguages(splitMultiValue($data[$key . '.LANGUES'] ?? []));
             if ($version !== '') writeLine('&nbsp;Version: ' . $version);
             writeLine('</TD></TR>');
             continue;
@@ -113,9 +143,7 @@ function renderDownloadRows($paramFile)
             $osName = OS_NAMES[strtoupper($osCode)] ?? '';
             if ($osName) writeLine(imageLink('', 'Logo' . $osName . '.png', $osName));
         }
-        foreach (splitMultiValue($data[$key . '.LANGUES'] ?? []) as $langCode) {
-            writeLine('<img src="' . flagUrl($langCode) . '" border=0>');
-        }
+        renderLanguages(splitMultiValue($data[$key . '.LANGUES'] ?? []));
         writeLine(sprintf(
             '&nbsp;Version: %s&nbsp;&nbsp;&nbsp;Size:&nbsp;<B>%1.1fKb</B>&nbsp;&nbsp;&nbsp;<em>Posted on %s</em>',
             $version, $size, $date

@@ -158,14 +158,18 @@ function findAsset($name)
 // ---------------------------------------------------------------------------
 
 /**
- * Outputs a <LINK> stylesheet tag.
+ * Outputs a <LINK> stylesheet tag, versioned with the file modification time.
  *
  * @param string $name  Filename inside the css/ directory.
  */
 function linkStylesheet($name)
 {
     $name = substr($name, 0, 1) === "/" ? $name : "css/$name";
-    writeLine('<LINK rel="stylesheet" href="' . findAsset($name) . '" type="text/css">');
+    $url  = findAsset($name);
+    // Cache busting: the file modification time forces a reload after each change.
+    $file = absolutePath(strtok($url, '?'));
+    if (file_exists($file)) $url .= (strpos($url, '?') === false ? '?' : '&') . 'v=' . filemtime($file);
+    writeLine('<LINK rel="stylesheet" href="' . htmlspecialchars($url) . '" type="text/css">');
 }
 
 /**
