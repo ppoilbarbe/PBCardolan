@@ -8,6 +8,12 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+### Added
+- `html/download/lib/file_download.txt`: PBoule description now links to the documents generated with the default configuration, published on GitHub Pages (https://ppoilbarbe.github.io/PBoule).
+
+### Fixed
+- `html/download/lib/file_download.txt`: PBoule releases link corrected (`PBBoule` → `PBoule`), French typography and punctuation fixed in its description.
+
 ## [2026.13] - 2026-11-28
 
 ### Changed

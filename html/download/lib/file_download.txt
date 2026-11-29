@@ -128,9 +128,11 @@ PBoule.Description>
 PBoule.Description>Le programme crée alors les feuilles de poules et de phases finales
 PBoule.Description>(plus d'autres choses, voir le programme).
 PBoule.Description>
-PBoule.Description>Voir <a href="https://github.com/ppoilbarbe/PBBoule/releases">les releases</a>
-PBoule.Description>pour récupérer les documents générés (pour les valeurs par défaut: poules de 4 ou 5, 6 à 32 équipes).
+PBoule.Description>Voir <a href="https://github.com/ppoilbarbe/PBoule/releases">les releases</a>
+PBoule.Description>pour récupérer les documents générés (pour les valeurs par défaut : poules de 4 ou 5, 6 à 32 équipes).
 PBoule.Description>
+PBoule.Description>Vous trouverez aussi les documents produits avec la configuration par défaut
+PBoule.Description>à l'adresse <a href="https://ppoilbarbe.github.io/PBoule">ppoilbarbe.github.io/PBoule</a>.
 PBoule.Version>
 PBoule.Compter>0
 
