@@ -8,10 +8,17 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.15] - 2026-12-16
+
+### Added
+- `html/download/lib/file_download.txt`: PBKDEnliveTools and PBKittyConfigStudio added to the downloadable programs.
+- `tools/update_icons.py`: `pbkdenlivetools.png` and `pbkittyconfigstudio.png` added to the icons synced from PBIcons.
+
 ### Changed
+- `html/download/lib/file_download.txt`: downloadable programs reordered.
 - `html/css/praetorians.css`: drop caps of the Praetorians page now use the QT StoryTime Caps font (subset limited to capitals A-Z, `html/fonts/QTStoryTimeCapsSubset.ttf`), loaded with `@font-face`; other characters fall back to Georgia. Drop cap size raised from 3.6em to 5em.
 - `html/css/praetorians.css`: the signature of the Praetorians page now uses the Miama script font (`html/fonts/Miama-Regular.ttf`, SIL Open Font License 1.1, covers polytonic Greek); synthetic bold and letter spacing removed so the cursive letters stay joined.
-- `html/licence/index.php`: the licence page now states copyright for that the QTStoryTimeCaps font (drop caps), and the Miama font (signature).
+- `html/licence/index.php`: the licence page now states the copyright for the QTStoryTimeCaps font (drop caps), and the Miama font (signature).
 
 ### Fixed
 - `README.md`: the easter egg section no longer says a Ctrl/Cmd+click is needed on `pi.png`; a plain click opens `/praetorians/`.

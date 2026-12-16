@@ -2,13 +2,15 @@
 Telecharge>PBRenamer
 Telecharge>PBNightingale
 Telecharge>PBPrompt
-Telecharge>PBRecipe
-Telecharge>PBRegisterActivity
 Telecharge>PBill
 Telecharge>PBDarkTemplate
-Telecharge>PBoule
+Telecharge>PBKDEnliveTools
+Telecharge>PBKittyConfigStudio
+Telecharge>PBRecipe
 Telecharge>PBCardolan
 Telecharge>PBIcons
+Telecharge>PBRegisterActivity
+Telecharge>PBoule
 
 
 PBRenamer.Fichier>https://github.com/ppoilbarbe/PBRenamer
@@ -210,3 +212,48 @@ PBill.Description>pour récupérer le fichier APK.
 PBill.Version>
 PBill.Compter>0
 
+PBKDEnliveTools.Fichier>https://github.com/ppoilbarbe/PBKDEnliveTools
+PBKDEnliveTools.Texte>PBKDEnliveTools
+PBKDEnliveTools.Langues>us
+PBKDEnliveTools.Systeme>L
+PBKDEnliveTools.Image>pbkdenlivetools.png
+PBKDEnliveTools.Titre>PBKDEnliveTools: Outils de filtres et transitions pour KDEnlive
+PBKDEnliveTools.Description>Ce dépôt contient des plugins de filtres et de transitions
+PBKDEnliveTools.Description>écrits pour KDEnlive (éditeur non linéaire de vidéos).
+PBKDEnliveTools.Description>
+PBKDEnliveTools.Description>Actuellement (16/12/2026), il n'y en a qu'un seul, « extendedges »,
+PBKDEnliveTools.Description>qui permet d'étendre les bords d'une image transformée en vidéo
+PBKDEnliveTools.Description>aux dimensions de la vidéo, si le format (Largeur x Hauteur) ne correspond
+PBKDEnliveTools.Description>pas. Par exemple, si la vidéo est plus large que l'image, les bords de l'image
+PBKDEnliveTools.Description>sont étendus par floutage, jusqu'aux bords de la vidéo (que ce soit en vertical
+PBKDEnliveTools.Description>ou en horizontal).
+PBKDEnliveTools.Version>
+PBKDEnliveTools.Compter>0
+
+PBKittyConfigStudio.Fichier>https://github.com/ppoilbarbe/PBKittyConfigStudio
+PBKittyConfigStudio.Texte>PBKittyConfigStudio
+PBKittyConfigStudio.Langues>cn es de fr it ru us vn
+PBKittyConfigStudio.Systeme>L M W
+PBKittyConfigStudio.Image>pbkittyconfigstudio.png
+PBKittyConfigStudio.Titre>PBKittyConfigStudio: GUI de configuration du terminal Kitty
+PBKittyConfigStudio.Description>Kitty (merci à Kovid Goyal et l'équipe de développement) est un terminal
+PBKittyConfigStudio.Description>axé sur le clavier (bien que des actions souris soient incluses) et sa
+PBKittyConfigStudio.Description>configuration se fait par un fichier texte à modifier manuellement.
+PBKittyConfigStudio.Description>
+PBKittyConfigStudio.Description>Pour remplir ce fichier texte, il faut connaitre les options, les valeurs pour
+PBKittyConfigStudio.Description>les options et les valeurs par défaut. Donc, avoir la documentation affichée
+PBKittyConfigStudio.Description>en permanence dès que l'on veut modifier la configuration de Kitty.
+PBKittyConfigStudio.Description>
+PBKittyConfigStudio.Description>Pour certains cela peut être problématique, et ce programme permet de s'en
+PBKittyConfigStudio.Description>affranchir (pas totalement mais presque). Il récupère les définitions
+PBKittyConfigStudio.Description>des paramètres directement dans le source de Kitty et les affiche de manière
+PBKittyConfigStudio.Description>graphique à l'écran.
+PBKittyConfigStudio.Description>
+PBKittyConfigStudio.Description>Pour plus de détails, voir la documentation dans
+PBKittyConfigStudio.Description><a href="https://github.com/ppoilbarbe/PBKittyConfigStudio">README.md</a>
+PBKittyConfigStudio.Description>et dans le programme.
+PBKittyConfigStudio.Description>
+PBKittyConfigStudio.Description>Voir <a href="https://github.com/ppoilbarbe/PBKittyConfigStudio/releases">les releases</a>
+PBKittyConfigStudio.Description>pour récupérer les exécutables.
+PBKittyConfigStudio.Version>
+PBKittyConfigStudio.Compter>0
