@@ -8,6 +8,9 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+### Changed
+- `html/links/data/links.txt`: APRIL entry now uses the "soutien" button as its image; description completed.
+
 ## [2026.16] - 2026-12-21
 
 ### Added

@@ -17,9 +17,10 @@ Lien>APRIL
 Lien>HOP
 
 APRIL.Fichier>https://www.april.org/
-APRIL.Image>https://www.april.org/files/association/documents/bannieres/APRIL_ENTREPRISE-MEMBRE.svg
+APRIL.Image>https://www.april.org/files/association/documents/bannieres/boutons/april_soutien4_520x242.svg
 APRIL.Description>Association pionnière du logiciel libre en France, l'APRIL
-APRIL.Description>promeut et défend le logiciel libre et ceux qui le font vivre.
+APRIL.Description>promeut et défend le logiciel libre et ceux qui le font vivre
+APRIL.Description>depuis 1996.
 
 HOP.Fichier>https://www.halteobsolescence.org/
 HOP.Image>https://www.halteobsolescence.org/wp-content/uploads/2024/08/logo_HOP.svg
