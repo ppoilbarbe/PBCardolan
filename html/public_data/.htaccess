@@ -1,0 +1,22 @@
+# /public_data/ : sert uniquement les fichiers dont l'adresse exacte est
+# connue ; aucun parcours du répertoire.
+#
+# Aucun listing de répertoire, et pas de page d'index implicite : une requête
+# sur un dossier renvoie 403 (ou 404 selon la configuration).
+Options -Indexes
+DirectoryIndex disabled
+
+# Tout fichier est téléchargeable par son URL exacte...
+<FilesMatch ".">
+    Require all granted
+</FilesMatch>
+
+# ... sauf les fichiers cachés (dont .htaccess lui-même)...
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# ... et les scripts, qui ne doivent jamais être exécutés depuis ce dossier.
+<FilesMatch "\.(php[0-9]?|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>

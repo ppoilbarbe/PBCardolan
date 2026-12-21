@@ -12,6 +12,7 @@ do_header('Quelques programmes maison');
 ?>
 <body>
 <?php do_page_open('Programmes', 3); ?>
+<p><img class="Banner" src="/images/banner-programs.webp" alt="Programmes"></p>
 
 <p>Voici quelques programmes développés à la maison pour un usage personnel.
 Je les ai mis sur <a href="https://github.com/ppoilbarbe">Github</a>

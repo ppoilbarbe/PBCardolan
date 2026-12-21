@@ -14,6 +14,7 @@
  *  8. Pied de page          — div.FondPage
  *  9. Téléchargements       — div.Download
  * 10. Recettes              — div.Recettes
+ * 14. Bannière de page      — img.Banner
  *
  * INTÉGRATION PBRECIPE
  * ────────────────────
@@ -425,6 +426,18 @@ img.HomeApril {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   font-family: var(--font-body);
   line-height: 1.5;
+}
+
+
+/* ══════════════════════════════════════════════════════════════════════════════
+   14. BANNIÈRE DE PAGE (img.Banner)
+   ══════════════════════════════════════════════════════════════════════════════ */
+img.Banner {
+  display: block;
+  width: 60vw;
+  max-width: 1024px;
+  height: auto;
+  margin: 0 auto 1em;
 }
 
 

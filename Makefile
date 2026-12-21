@@ -31,6 +31,8 @@ help: ## Cette aide
 		awk 'BEGIN {FS=":.*?## "}; {printf "  $(G)%-12s$(R) %s\n", $$1, $$2}'
 	@printf "\n$(Y)Variables :$(R)\n"
 	@printf "  $(G)PORT$(R)         Port du serveur PHP local (défaut : $(Y)$(PORT)$(R))\n"
+	@printf "  $(G)ARGS$(R)         Options passées à update-icons, ex. $(C)ARGS=\"--local ../PBIcons\"$(R)\n"
+	@printf "                 (lit un dépôt PBIcons local au lieu de GitHub)\n"
 	@printf "  $(G)NOCONDA$(R)      Contourne pixi ; les outils doivent être dans le PATH\n"
 	@printf "                 ex. $(C)make test NOCONDA=1$(R)\n"
 	@printf "                 Requis pour livetest avec MariaDB : le PHP pixi n'a pas\n"
@@ -95,8 +97,8 @@ test: ## Vérifie la syntaxe PHP de tous les fichiers du site
 	    exit 1; \
 	fi
 
-update-icons: ## Met à jour html/images/*.png depuis le dépôt PBIcons
-	@$(CONDA_RUN) python3 tools/update_icons.py
+update-icons: ## Met à jour html/images depuis le dépôt PBIcons (options : ARGS)
+	@$(CONDA_RUN) python3 tools/update_icons.py $(ARGS)
 
 favicon: $(FAVICON) ## Génère favicon.ico (multi-tailles) depuis pbcardolan-full.png
 

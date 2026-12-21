@@ -12,6 +12,7 @@ do_header('Quelques informations sur le mah-jong', ['keywords' => 'Mah-Jong,Fran
 ?>
 <body>
 <?php do_page_open('Mah-Jong', 0); ?>
+<p><img class="Banner" src="/images/banner-mahjong.webp" alt="Mah-Jong"></p>
 
 <p>Pour ceux que le mah-jong intéresse, voici un recueil de quelques règles que
 j'ai pu glaner ici et là.</p>

@@ -8,6 +8,25 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.16] - 2026-12-21
+
+### Added
+- `/links/` page: links are now listed in a table like the downloads, read from `html/links/data/links.txt` (APRIL and HOP), after a short introduction and the `banner-links.webp` banner (`img.Banner` style in `general.css`).
+- `/download/` page: `banner-programs.webp` banner above the introduction.
+- `/mahjong/` page: `banner-mahjong.webp` banner above the introduction.
+
+### Changed
+- `html/include/download.lib.php`: the key listing the entries can be chosen (`Telecharge` by default); the info line of a URL entry is omitted when it has no system, language or version. An entry with an image but no link text uses the image itself as the link.
+- `tools/update_icons.py`: an icon whose destination extension differs from the source is converted to that format, with a per-icon `quality` (`Q90`); `banner-links.webp` and `banner-programs.webp` added.
+- `tools/update_icons.py`: new `--local DIR` option to read the icons from a local PBIcons working copy instead of GitHub; `make update-icons` passes its options through `ARGS`.
+
+### Removed
+- `html/include/layout.lib.php`: unused `underConstruction()` function, and its `html/images/Construction.gif` image.
+
+### Security
+- `html/links/data/.htaccess`: the links data directory cannot be accessed from the web.
+- New `html/public_data/` directory: files can be downloaded only by their exact URL; no directory listing or index page, hidden files and scripts are denied.
+
 ## [2026.15] - 2026-12-16
 
 ### Added

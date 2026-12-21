@@ -1,0 +1,28 @@
+# Liens affichés sur la page /links/.
+#
+# Format : CLEF>VALEUR (voir include/params.lib.php).
+#   Lien>NOM                  ajoute l'entrée NOM, dans l'ordre d'affichage
+#   NOM.Fichier>URL           adresse du lien (http:// ou https://)
+#   NOM.Texte>TEXTE           texte du lien ; sans texte, l'image sert de lien,
+#                             et sans image non plus, l'URL sert de texte
+#   NOM.Image>FICHIER         image facultative (cherchée dans images/, ou URL),
+#                             affichée au-dessus du texte du lien
+#   NOM.Description>LIGNE     description, une ligne par entrée, HTML autorisé ;
+#                             une ligne vide produit un saut de ligne
+#   NOM.Langues>CODES         facultatif : drapeaux (codes pays ISO 3166)
+#   NOM.Systeme>CODES         facultatif : W L M A
+#   NOM.Version>TEXTE         facultatif
+#
+Lien>APRIL
+Lien>HOP
+
+APRIL.Fichier>https://www.april.org/
+APRIL.Image>https://www.april.org/files/association/documents/bannieres/APRIL_ENTREPRISE-MEMBRE.svg
+APRIL.Description>Association pionnière du logiciel libre en France, l'APRIL
+APRIL.Description>promeut et défend le logiciel libre et ceux qui le font vivre.
+
+HOP.Fichier>https://www.halteobsolescence.org/
+HOP.Image>https://www.halteobsolescence.org/wp-content/uploads/2024/08/logo_HOP.svg
+HOP.Description>Halte à l'Obsolescence Programmée : association qui lutte
+HOP.Description>contre l'obsolescence programmée et pour des produits durables
+HOP.Description>et réparables.

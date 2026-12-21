@@ -181,10 +181,3 @@ function closePage()
     writeLine('</DIV>'); // body-layout
     writeLine('</DIV>'); // page-layout
 }
-
-/** Displays an "under construction" placeholder. */
-function underConstruction()
-{
-    writeLine("<BR><BR><H1>Cette page est en cours d'écriture</H1>");
-    writeLine('<P align=center>' . imageLink('', 'Construction.gif') . '<BR><BR></P>');
-}
