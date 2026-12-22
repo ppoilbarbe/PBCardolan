@@ -10,6 +10,10 @@ number incremented for each release within that year.
 
 ### Changed
 - `html/links/data/links.txt`: APRIL entry now uses the "soutien" button as its image; description completed.
+- `html/include/recipe_integration.lib.php`: each recipe section loads the `recipes.css` of its own directory (Cocktails used the one of Recettes), instead of an `@import` in `html/css/recipes.css`.
+
+### Fixed
+- Recipe pages: browsers could keep using the old `recipes.css` after a PBRecipe export; its address now includes the version.
 
 ## [2026.16] - 2026-12-21
 

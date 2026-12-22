@@ -33,7 +33,7 @@ writeLine('<p>La police «&nbsp;Miama&nbsp;», utilisée pour la signature de la
     . 'est Copyright © 2008-2011 Linus Romer, distribuée sous '
     . '<a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</p>');
 
-writeLine('<p>Pour toute question, contactez le webmaster : '
+writeLine('<p>Pour toute question, contactez le webmestre : '
     . '<a href="mailto:webmaster@cardolan.net">webmaster@cardolan.net</a>.</p>');
 
 do_footer();

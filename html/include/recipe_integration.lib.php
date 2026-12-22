@@ -47,7 +47,9 @@ function recipe_header(string $type): void
     }
     do_header($html_title, [
         'keywords' => $keywords,
-        'css' => ['/css/recipes.css'],
+        // Loaded directly, not with @import: linkStylesheet() adds the version
+        // that makes browsers reload it after each PBRecipe export.
+        'css' => ["/$type/css/recipes.css", '/css/recipes.css'],
     ]);
 }
 

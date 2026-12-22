@@ -170,9 +170,9 @@ function closePage()
         linkTarget: '_blank'
     ));
     writeLine('</td><td>');
-    writeLine('©<a href="mailto:webmaster@cardolan.net">Marcel Spock 1999-2026</a>');
+    writeLine('©<a href="mailto:webmaster@cardolan.net">Marcel Spock</a> 1999-2026');
     writeLineBr('<a href="/licence/">CC BY-NC-SA</a>');
-    writeLine('Vous êtes le visiteur n°<img src="http://perso0.proxad.net/cgi-bin/wwwcount.cgi?dd=D&df=RANDOM&md=12&ft=2"><br>Compteur complètement libre de ses opinions');
+    // writeLine('Vous êtes le visiteur n°<img src="http://perso0.proxad.net/cgi-bin/wwwcount.cgi?dd=D&df=RANDOM&md=12&ft=2"><br>Compteur complètement libre de ses opinions');
     writeLine('</td><td>');
     writeLine(imageLink('/blason/', 'home-hobbit.png', 'Le blason de Cardolan', '', '', '', '', '', '', 'Cul-de-Sac'));
     writeLine('</td></tr></table>');
