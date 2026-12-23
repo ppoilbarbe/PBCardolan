@@ -1,19 +1,24 @@
 # Téléchargement des fichiers MahJong. Français
 Telecharge>Pdf
-Telecharge>Xls
+Telecharge>Ods
 
-Pdf.Fichier>ReglesMahJong.pdf
+Pdf.Fichier>ReglesMahjong.pdf
 Pdf.Langues>fr
 Pdf.Systeme>
 Pdf.Description>Description de règles glanées ici et la
-Pdf.Description>et regroupées dans ce document
-Pdf.Version>1.1
-Pdf.Compter>1
+Pdf.Description>et regroupées dans ce document.
+Pdf.Description>
+Pdf.Description>Version refaite avec des outils libres (la version précédente
+Pdf.Description>datait de 2002).
+Pdf.Version>2.0
 
-Xls.Fichier>CalculMahjong.zip
-Xls.Langues>fr
-Xls.Systeme>
-Xls.Description>Tableau excel permettant de calculer simplement les gains
-Xls.Description>de chacun des joueurs en déclarant leur main
-Xls.Version>1.1
-Xls.Compter>1
+Ods.Fichier>CalculMahjong.ods
+Ods.Langues>fr
+Ods.Systeme>
+Ods.Description>Tableau LibreOffice Calc (équivalent libre de Excel) permettant
+Ods.Description>de calculer simplement les gains de chacun des joueurs
+Ods.Description>en déclarant leur main
+Ods.Description>
+Ods.Description>Version refaite avec des outils libres (la version précédente
+Ods.Description>datait de 2002).
+Ods.Version>2.0

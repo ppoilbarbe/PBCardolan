@@ -5,6 +5,9 @@ $_DOWNLOAD_LIB_INC = 1;
 require_once includePath('params.lib.php');
 require_once includePath('base.lib.php');
 
+// Directory holding the locally hosted files, relative to the site root.
+const DOWNLOAD_DIR = '/public_data/';
+
 // Maps single-letter OS codes (as used in data files) to display names.
 const OS_NAMES = ['W' => 'Windows', 'L' => 'Linux', 'M' => 'MacOS', 'A' => 'Android'];
 
@@ -95,7 +98,6 @@ function renderDownloadRows($paramFile, $listKey = 'TELECHARGE')
         $key      = strtoupper($entry);
         $filename = $data[$key . '.FICHIER'][0];
         $isUrl    = (bool) preg_match('#^https?://#i', $filename);
-        $counted  = !$isUrl && $data[$key . '.COMPTER'][0];
         $linkText = $data[$key . '.TEXTE'][0] ?? '';
 
         $image    = $data[$key . '.IMAGE'][0] ?? '';
@@ -129,9 +131,7 @@ function renderDownloadRows($paramFile, $listKey = 'TELECHARGE')
             continue;
         }
 
-        $sysPath = $counted
-            ? absolutePath('/sendfiles/' . $filename)
-            : absolutePath($filename);
+        $sysPath = absolutePath(DOWNLOAD_DIR . $filename);
 
         if (!file_exists($sysPath)) {
             writeLine("<TR><TD>$filename<BR>$sysPath</TD><TD><B>PAS TROUVE</B></TD></TR>");
@@ -147,19 +147,7 @@ function renderDownloadRows($paramFile, $listKey = 'TELECHARGE')
         $size    = filesize($sysPath) / 1024.0;
         $version = $data[$key . '.VERSION'][0] ?? '';
 
-        $downloads = '';
-        if ($counted) {
-            $logFile = $sysPath . '.count';
-            if (file_exists($logFile) && filemtime($sysPath) <= filemtime($logFile)) {
-                $count = (int) file_get_contents($logFile);
-                if ($count > 1)
-                    $downloads = sprintf('&nbsp;&nbsp;&nbsp;Téléchargé %d fois', $count);
-            }
-        }
-
-        $href = $counted
-            ? BASE_PATH . '/send_file.php?FICHIER=' . rawurlencode($filename)
-            : absoluteUrl($filename);
+        $href = BASE_PATH . DOWNLOAD_DIR . rawurlencode($filename);
         writeLine('<TR>');
         writeLine('<TD class="Fichier">' . fileCell($href, $linkText, $image, $filename, $entry) . '</TD>');
         writeLine('<TD class="Texte">' . $description . '</TD>');
@@ -174,7 +162,7 @@ function renderDownloadRows($paramFile, $listKey = 'TELECHARGE')
         writeLine(sprintf(
             '&nbsp;Version: %s&nbsp;&nbsp;&nbsp;Size:&nbsp;<B>%1.1fKb</B>&nbsp;&nbsp;&nbsp;<em>Posted on %s</em>',
             $version, $size, $date
-        ) . $downloads);
+        ));
         writeLine('</TD></TR>');
     }
 }

@@ -27,7 +27,6 @@ PBRenamer.Description>Voir <a href="https://github.com/ppoilbarbe/PBRenamer/rele
 PBRenamer.Description>pour récupérer les exécutables.
 PBRenamer.Description>
 PBRenamer.Version>
-PBRenamer.Compter>0
 
 PBNightingale.Fichier>https://github.com/ppoilbarbe/PBNightingale
 PBNightingale.Texte>PBNightingale
@@ -51,7 +50,6 @@ PBNightingale.Description><i><b>Note : Nightingale</b>, en anglais c'est un ros
 PBNightingale.Description>mais en argot français, un rossignol c'est aussi un passe-partout ou
 PBNightingale.Description>un outil pour crocheter les serrures.</i>
 PBNightingale.Version>
-PBNightingale.Compter>0
 
 PBRegisterActivity.Fichier>https://github.com/ppoilbarbe/PBRegisterActivity
 PBRegisterActivity.Texte>PBRegisterActivity
@@ -68,7 +66,6 @@ PBRegisterActivity.Description>Voir <a href="https://github.com/ppoilbarbe/PBReg
 PBRegisterActivity.Description>pour récupérer les exécutables.
 PBRegisterActivity.Description>
 PBRegisterActivity.Version>
-PBRegisterActivity.Compter>0
 
 PBDarkTemplate.Fichier>https://github.com/ppoilbarbe/PBDarkTemplate
 PBDarkTemplate.Texte>PBDarkTemplate
@@ -87,7 +84,6 @@ PBDarkTemplate.Description>Voir <a href="https://github.com/ppoilbarbe/PBDarkTem
 PBDarkTemplate.Description>pour récupérer les fichiers zip des deux modèles.
 PBDarkTemplate.Description>
 PBDarkTemplate.Version>
-PBDarkTemplate.Compter>0
 
 PBPrompt.Fichier>https://github.com/ppoilbarbe/PBPrompt
 PBPrompt.Texte>PBPrompt
@@ -113,7 +109,6 @@ PBPrompt.Description>Voir <a href="https://github.com/ppoilbarbe/PBPrompt/releas
 PBPrompt.Description>pour récupérer les exécutables.
 PBPrompt.Description>
 PBPrompt.Version>
-PBPrompt.Compter>0
 
 PBoule.Fichier>https://github.com/ppoilbarbe/PBoule
 PBoule.Texte>PBoule
@@ -136,7 +131,6 @@ PBoule.Description>
 PBoule.Description>Vous trouverez aussi les documents produits avec la configuration par défaut
 PBoule.Description>à l'adresse <a href="https://ppoilbarbe.github.io/PBoule">ppoilbarbe.github.io/PBoule</a>.
 PBoule.Version>
-PBoule.Compter>0
 
 PBRecipe.Fichier>https://github.com/ppoilbarbe/PBRecipe
 PBRecipe.Texte>PBRecipe
@@ -156,7 +150,6 @@ PBRecipe.Description>pour récupérer les exécutables.
 PBRecipe.Description>
 PBRecipe.Description>Ce programme sert à gérer les recettes de cuisine et les cocktails de ce site.
 PBRecipe.Version>
-PBRecipe.Compter>0
 
 PBCardolan.Fichier>https://github.com/ppoilbarbe/PBCardolan
 PBCardolan.Texte>PBCardolan
@@ -166,7 +159,6 @@ PBCardolan.Image>pbcardolan.png
 PBCardolan.Titre>PBCardolan: Source du site https://www.cardolan.net
 PBCardolan.Description>Ce dépôt contient le source du site https://www.cardolan.net
 PBCardolan.Version>
-PBCardolan.Compter>0
 
 PBIcons.Fichier>https://github.com/ppoilbarbe/PBIcons
 PBIcons.Texte>PBIcons
@@ -179,7 +171,6 @@ PBIcons.Description>(pixels) ainsi que leur vectorisation (SVG).
 PBIcons.Description>Ces images sont ensuite réutilisées dans mes autres projets, soit la version
 PBIcons.Description>vectorisée, soit une version réduite (question de place) de l'image « raster ».
 PBIcons.Version>
-PBIcons.Compter>0
 
 PBill.Fichier>https://github.com/ppoilbarbe/PBill
 PBill.Texte>PBill
@@ -210,7 +201,6 @@ PBill.Description>
 PBill.Description>Voir <a href="https://github.com/ppoilbarbe/PBill/releases">les releases</a>
 PBill.Description>pour récupérer le fichier APK.
 PBill.Version>
-PBill.Compter>0
 
 PBKDEnliveTools.Fichier>https://github.com/ppoilbarbe/PBKDEnliveTools
 PBKDEnliveTools.Texte>PBKDEnliveTools
@@ -228,7 +218,6 @@ PBKDEnliveTools.Description>pas. Par exemple, si la vidéo est plus large que l'
 PBKDEnliveTools.Description>sont étendus par floutage, jusqu'aux bords de la vidéo (que ce soit en vertical
 PBKDEnliveTools.Description>ou en horizontal).
 PBKDEnliveTools.Version>
-PBKDEnliveTools.Compter>0
 
 PBKittyConfigStudio.Fichier>https://github.com/ppoilbarbe/PBKittyConfigStudio
 PBKittyConfigStudio.Texte>PBKittyConfigStudio
@@ -256,4 +245,3 @@ PBKittyConfigStudio.Description>
 PBKittyConfigStudio.Description>Voir <a href="https://github.com/ppoilbarbe/PBKittyConfigStudio/releases">les releases</a>
 PBKittyConfigStudio.Description>pour récupérer les exécutables.
 PBKittyConfigStudio.Version>
-PBKittyConfigStudio.Compter>0
