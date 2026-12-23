@@ -8,10 +8,13 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.17] - 2026-12-23
+
 ### Changed
 - `html/links/data/links.txt`: APRIL entry now uses the "soutien" button as its image; description completed.
 - `html/include/recipe_integration.lib.php`: each recipe section loads the `recipes.css` of its own directory (Cocktails used the one of Recettes), instead of an `@import` in `html/css/recipes.css`.
 - Download links point directly to the files, moved from `html/sendfiles/` to `html/public_data/`.
+- `/mahjong/` page: rules (PDF) and score sheet redone with free software, version 2.0; the score sheet is now a LibreOffice Calc file instead of an Excel one.
 
 ### Removed
 - `html/send_file.php`, the `html/sendfiles/` directory and the download counter, along with the `Compter` key of the download data files.
