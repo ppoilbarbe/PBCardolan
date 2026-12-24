@@ -2,15 +2,11 @@
 /**
  * index.php — Site home page.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 
 do_header('Page personnelle de Philippe Poilbarbe', [
-    'keywords'   => 'Mah-Jong,Cocktails,Français',
-    'favicon'    => 'favicon.ico',
-    'css'        => ['pi-egg.css'],
+    'description' => 'Site personnel de Philippe Poilbarbe, alias Marcel Spock, avec des recettes de cuisine et de cocktails, des logiciels libres, le mah-jong et quelques liens.',
+    'css'         => ['pi-egg.css'],
 ]);
 ?>
 <body>
@@ -43,7 +39,7 @@ writeLine('})();');
 writeLine('</script>');
 writeLine(imageLink(
     'https://www.april.org/adherer?referent=Philippe+POILBARBE+%28ppoilbarbe%29',
-    'http://www.april.org/files/association/documents/bannieres/banniere_horizontale_soutien_adherent_fulltext_486_par_60.png',
+    'https://www.april.org/files/association/documents/bannieres/banniere_horizontale_soutien_adherent_fulltext_486_par_60.png',
     'Promouvoir et soutenir le logiciel libre',
     class: 'HomeApril',
     linkTarget: '_blank'

@@ -2,12 +2,11 @@
 /**
  * blason/index.php — Explication du blason de Cardolan.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 
-do_header('Le blason de Cardolan', ['keywords' => 'Cardolan,Tolkien,Blason,Arnor,Français']);
+do_header('Le blason de Cardolan', [
+    'description' => 'Le blason du royaume de Cardolan, inspiré de l\'œuvre de J.R.R. Tolkien, et la signification de ses symboles, arbre doré, étoiles, montagnes et couronne.',
+]);
 ?>
 <body>
 <?php
@@ -21,8 +20,7 @@ writeLine('<p>' . imageLink(
     'pbcardolan-full.png',
     'Le blason de Cardolan',
     'Blason-img',
-    '', '', '', '', '', '',
-    '_blank'
+    linkTarget: '_blank'
 ) . '</p>');
 
 writeLine('<p>Ce blason a été composé pour représenter le royaume de Cardolan, '

@@ -8,44 +8,29 @@ require_once includePath('base.lib.php');
 // <HEAD> section
 // ---------------------------------------------------------------------------
 
-/** Outputs a favicon <link> tag. */
-function setFavicon($iconFile)
-{
-    writeLine("<link rel=\"shortcut icon\" type=\"image/gif\" href=\"$iconFile\">");
-}
-
 /**
- * Opens the HTML document: sets no-cache headers, outputs DOCTYPE through
+ * Opens the HTML document: sets the no-cache header, outputs DOCTYPE through
  * the opening <HEAD> tags.
  *
- * @param string       $title    Page title.
- * @param string|array $keywords Meta keywords (string or array of strings).
+ * @param string $title       Page title.
+ * @param string $description Summary shown by search engines ('' = none).
  */
-function openHead($title, $keywords = '')
+function openHead($title, $description = '')
 {
-    header('Expires: Mon, 01 Jan 2004 05:00:00 GMT');
-    header('Last-Modified: ' . gmdate('D, d M Y H:i:s') . ' GMT');
-    header('Cache-Control: no-cache, must-revalidate');
-    header('Pragma: no-cache');
+    header('Cache-Control: no-cache');
 
     writeLine('<!DOCTYPE HTML>');
     writeLine('<HTML lang="fr">');
     writeLine('<HEAD>');
     writeLine('<META HTTP-EQUIV="Content-type" CONTENT="text/html; charset=utf-8">');
     writeLine('<META NAME="viewport" CONTENT="width=device-width, initial-scale=1">');
-    writeLine('<META HTTP-EQUIV="Expires" CONTENT="' . date('l, F d Y 00:00:00', time() + 60) . ' GMT">');
     writeLine("<TITLE>$title</TITLE>");
-    writeLine('<META NAME="author" CONTENT="philippe@cardolan.net">');
+    if ($description !== '')
+        writeLine('<META NAME="description" CONTENT="' . htmlspecialchars($description) . '">');
+    writeLine('<META NAME="author" CONTENT="Marcel Spock">');
 
-    foreach ((array) $keywords as $kw) {
-        if (!$kw) continue;
-        writeLine('<META HTTP-EQUIV="Keywords" CONTENT="' . $kw . '">');
-        writeLine('<META NAME="keywords"       CONTENT="' . $kw . '">');
-    }
-
-    writeLine('<META NAME="COPYRIGHT" CONTENT="Ph. Poilbarbe 1999-2026">');
-    writeLine('<META NAME="ROBOTS"    CONTENT="NOARCHIVE">');
-    writeLine('<META NAME="ROBOTS"    CONTENT="ALL">');
+    writeLine('<LINK rel="license" href="/licence/">');
+    writeLine('<LINK rel="icon" type="image/x-icon" href="/images/favicon.ico">');
 }
 
 /**
@@ -156,7 +141,7 @@ function openPage($title, $activeBtn, $buttons, $logo = false)
 
 /**
  * Closes the content area and renders the page footer (April.org banner,
- * copyright notice, visitor counter, home button).
+ * copyright notice, home button).
  * The </BODY> and </HTML> tags are written explicitly by each page.
  */
 function closePage()
@@ -165,16 +150,15 @@ function closePage()
     writeLine('<table><tr><td>');
     writeLine(imageLink(
         'https://www.april.org/adherer?referent=Philippe+POILBARBE+%28ppoilbarbe%29',
-        'http://www.april.org/files/association/documents/bannieres/bouton_web_soutien_88x31.gif',
+        'https://www.april.org/files/association/documents/bannieres/bouton_web_soutien_88x31.gif',
         'Promouvoir et soutenir le logiciel libre',
         linkTarget: '_blank'
     ));
     writeLine('</td><td>');
-    writeLine('©<a href="mailto:webmaster@cardolan.net">Marcel Spock</a> 1999-2026');
+    writeLine('©<a href="mailto:webmaster@cardolan.net">Marcel Spock</a> 1999-' . date('Y'));
     writeLineBr('<a href="/licence/">CC BY-NC-SA</a>');
-    // writeLine('Vous êtes le visiteur n°<img src="http://perso0.proxad.net/cgi-bin/wwwcount.cgi?dd=D&df=RANDOM&md=12&ft=2"><br>Compteur complètement libre de ses opinions');
     writeLine('</td><td>');
-    writeLine(imageLink('/blason/', 'home-hobbit.png', 'Le blason de Cardolan', '', '', '', '', '', '', 'Cul-de-Sac'));
+    writeLine(imageLink('/blason/', 'home-hobbit.png', 'Le blason de Cardolan', title: 'Cul-de-Sac'));
     writeLine('</td></tr></table>');
     writeLine('</DIV>'); // FondPage
     writeLine('</DIV>'); // ZoneCentre

@@ -2,9 +2,6 @@
 /**
  * praetorians/index.php — Easter egg page (accessible only via the pi.png link on the home page).
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 
 do_header('ὁ Κέρβερος τῶν Πραιτωριανῶν', ['css' => ['praetorians.css']]);

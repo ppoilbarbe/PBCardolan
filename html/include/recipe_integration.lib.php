@@ -17,8 +17,7 @@
  *   </body></html>
  *
  * @param string $type  Recipe section label (e.g. the SITE_TITLE constant from
- *                      PBRecipe's config.php).  Used as the page sub-title and
- *                      meta keywords.
+ *                      PBRecipe's config.php).  Used as the page sub-title.
  */
 if (isset($_RECIPE_INTEGRATION_LIB_INC)) return;
 $_RECIPE_INTEGRATION_LIB_INC = 1;
@@ -33,20 +32,20 @@ function recipe_header(string $type): void
     if ($type == "recettes")
     {
       $html_title = 'Recettes — Pour les affamés';
-      $keywords = "Recettes, Cuisine";
+      $description = 'Recettes de cuisine faciles à consulter, avec leurs ingrédients et leur préparation.';
     }
     elseif ($type == "cocktails")
     {
-      $html_title = 'Cocktails — Pour les assoifés';
-      $keywords = "Cocktails, mocktails, long drinks, highballs, tiki drinks, short drinks, punchs";
+      $html_title = 'Cocktails — Pour les assoiffés';
+      $description = 'Recettes de cocktails et de mocktails, avec leurs ingrédients et leur préparation.';
     }
     else
     {
       $html_title = $type;
-      $keywords = "recettes";
+      $description = '';
     }
     do_header($html_title, [
-        'keywords' => $keywords,
+        'description' => $description,
         // Loaded directly, not with @import: linkStylesheet() adds the version
         // that makes browsers reload it after each PBRecipe export.
         'css' => ["/$type/css/recipes.css", '/css/recipes.css'],

@@ -97,72 +97,46 @@ function renderDownloadRows($paramFile, $listKey = 'TELECHARGE')
     foreach ($data[strtoupper($listKey)] ?? [] as $entry) {
         $key      = strtoupper($entry);
         $filename = $data[$key . '.FICHIER'][0];
-        $isUrl    = (bool) preg_match('#^https?://#i', $filename);
-        $linkText = $data[$key . '.TEXTE'][0] ?? '';
+        $version  = $data[$key . '.VERSION'][0] ?? '';
+        $details  = $version !== '' ? ['Version&nbsp;: ' . $version] : [];
 
-        $image    = $data[$key . '.IMAGE'][0] ?? '';
-
-        if ($isUrl) {
-            $description = '';
-            foreach ($data[$key . '.DESCRIPTION'] ?? [] as $line) {
-                $description .= $line === '' ? "<BR>\n" : autoLinkUrls($line) . "\n";
+        if (preg_match('#^https?://#i', $filename)) {
+            $href = $label = htmlspecialchars($filename);
+        } else {
+            $sysPath = absolutePath(DOWNLOAD_DIR . $filename);
+            if (!file_exists($sysPath)) {
+                writeLine("<TR><TD>$filename<BR>$sysPath</TD><TD><B>PAS TROUVE</B></TD></TR>");
+                continue;
             }
-            $version = $data[$key . '.VERSION'][0] ?? '';
-            $href    = htmlspecialchars($filename);
-
-            writeLine('<TR>');
-            writeLine('<TD class="Fichier">' . fileCell($href, $linkText, $image, $href, $entry) . '</TD>');
-            writeLine('<TD class="Texte">' . $description . '</TD>');
-            writeLine('</TR>');
-
-            $systems   = splitMultiValue($data[$key . '.SYSTEME'] ?? []);
-            $languages = splitMultiValue($data[$key . '.LANGUES'] ?? []);
-            // Plain links (e.g. the /links/ page) usually have no info line at all.
-            if (!$systems && !$languages && $version === '') continue;
-
-            writeLine('<TR><TD class="Infos" colspan=2>');
-            foreach ($systems as $osCode) {
-                $osName = OS_NAMES[strtoupper($osCode)] ?? '';
-                if ($osName) writeLine(imageLink('', 'Logo' . $osName . '.png', $osName));
-            }
-            renderLanguages($languages);
-            if ($version !== '') writeLine('&nbsp;Version: ' . $version);
-            writeLine('</TD></TR>');
-            continue;
-        }
-
-        $sysPath = absolutePath(DOWNLOAD_DIR . $filename);
-
-        if (!file_exists($sysPath)) {
-            writeLine("<TR><TD>$filename<BR>$sysPath</TD><TD><B>PAS TROUVE</B></TD></TR>");
-            continue;
+            $href      = DOWNLOAD_DIR . rawurlencode($filename);
+            $label     = $filename;
+            $details[] = 'Taille&nbsp;: <B>' . number_format(filesize($sysPath) / 1024, 1, ',', '') . '&nbsp;Ko</B>';
+            $details[] = '<em>Publié le ' . frenchDate('j-M-Y', filemtime($sysPath)) . '</em>';
         }
 
         $description = '';
         foreach ($data[$key . '.DESCRIPTION'] ?? [] as $line) {
-            $description .= $line === '' ? "<BR>\n" : $line . "\n";
+            $description .= $line === '' ? "<BR>\n" : autoLinkUrls($line) . "\n";
         }
+        $cell = fileCell($href, $data[$key . '.TEXTE'][0] ?? '', $data[$key . '.IMAGE'][0] ?? '', $label, $entry);
 
-        $date    = frenchDate('j-M-Y', filemtime($sysPath));
-        $size    = filesize($sysPath) / 1024.0;
-        $version = $data[$key . '.VERSION'][0] ?? '';
-
-        $href = BASE_PATH . DOWNLOAD_DIR . rawurlencode($filename);
         writeLine('<TR>');
-        writeLine('<TD class="Fichier">' . fileCell($href, $linkText, $image, $filename, $entry) . '</TD>');
+        writeLine('<TD class="Fichier">' . $cell . '</TD>');
         writeLine('<TD class="Texte">' . $description . '</TD>');
         writeLine('</TR>');
 
+        $systems   = splitMultiValue($data[$key . '.SYSTEME'] ?? []);
+        $languages = splitMultiValue($data[$key . '.LANGUES'] ?? []);
+        // Plain links (e.g. the /links/ page) usually have no info line at all.
+        if (!$systems && !$languages && !$details) continue;
+
         writeLine('<TR><TD class="Infos" colspan=2>');
-        foreach (splitMultiValue($data[$key . '.SYSTEME'] ?? []) as $osCode) {
+        foreach ($systems as $osCode) {
             $osName = OS_NAMES[strtoupper($osCode)] ?? '';
             if ($osName) writeLine(imageLink('', 'Logo' . $osName . '.png', $osName));
         }
-        renderLanguages(splitMultiValue($data[$key . '.LANGUES'] ?? []));
-        writeLine(sprintf(
-            '&nbsp;Version: %s&nbsp;&nbsp;&nbsp;Size:&nbsp;<B>%1.1fKb</B>&nbsp;&nbsp;&nbsp;<em>Posted on %s</em>',
-            $version, $size, $date
-        ));
+        renderLanguages($languages);
+        if ($details) writeLine('&nbsp;' . implode('&nbsp;&nbsp;&nbsp;', $details));
         writeLine('</TD></TR>');
     }
 }

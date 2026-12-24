@@ -30,27 +30,14 @@ require_once includePath('nav_buttons.lib.php');
  *
  * @param string $htmlTitle  Text for the HTML <TITLE> tag.
  * @param array  $opts {
- *   string       keywords    Meta keywords.
- *   string       rss         URL of an RSS feed (emits <link rel="alternate">).
- *   string       favicon     Favicon image filename.
- *   string|array javascript  Extra JS files to load from jscript/.
- *   array        css         Extra CSS files to load from css/.
+ *   string description  Summary shown by search engines.
+ *   array  css          Extra CSS files to load from css/.
  * }
  */
 function do_header(string $htmlTitle, array $opts = [])
 {
-    $keywords   = $opts['keywords']   ?? '';
-    $rss        = $opts['rss']        ?? '';
-    $favicon    = $opts['favicon']    ?? '';
-    $javascript = (array) ($opts['javascript'] ?? []);
-    $css        = (array) ($opts['css'] ?? []);
-
-    openHead($htmlTitle, $keywords);
-    if ($favicon) setFavicon(findImage($favicon));
-    if ($rss)     writeLine('<link rel="alternate" type="application/rss+xml" title="RSS" href="'
-                        . htmlspecialchars($rss) . '">');
-    closeHead(['css' => $css]);
-    foreach ($javascript as $js) linkScript($js);
+    openHead($htmlTitle, $opts['description'] ?? '');
+    closeHead(['css' => $opts['css'] ?? []]);
 }
 
 /**

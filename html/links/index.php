@@ -2,13 +2,12 @@
 /**
  * links/index.php — Useful links, read from data/links.txt.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 require_once includePath('download.lib.php');
 
-do_header('Quelques liens plus ou moins utiles', ['keywords' => 'Liens,Français']);
+do_header('Quelques liens plus ou moins utiles', [
+    'description' => 'Une sélection de liens vers des associations, des projets et des sites utiles, notamment sur le logiciel libre et l\'obsolescence programmée.',
+]);
 ?>
 <body>
 <?php

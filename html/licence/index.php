@@ -2,12 +2,11 @@
 /**
  * licence/index.php — Mentions légales et licences du site.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 
-do_header('Mentions légales et licences', ['keywords' => 'Licence,CC BY-NC-SA,Français']);
+do_header('Mentions légales et licences', [
+    'description' => 'Mentions légales du site et licences des textes, des images et des polices de caractères.',
+]);
 ?>
 <body>
 <?php

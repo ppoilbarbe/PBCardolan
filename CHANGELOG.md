@@ -8,6 +8,29 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+### Added
+- Main pages: `description` META tag, set by the new `description` option of `do_header()`.
+
+### Changed
+- Pages: `author` META tag now holds a name instead of an e-mail address; `COPYRIGHT` META tag replaced by a `rel="license"` link to `/licence/`.
+- Footer: the copyright end year is now the current year.
+- PHP errors are no longer displayed by the pages themselves, only by `make livetest`.
+- April images loaded over HTTPS.
+- Favicon declared on every page instead of the home page only; the `favicon` option of `do_header()` is removed.
+- Download tables: file size and date labels are now in French; common rendering for local files and external links.
+
+### Removed
+- Pages: obsolete `Expires` META tag and redundant HTTP cache headers; only `Cache-Control: no-cache` remains.
+- Pages: `ROBOTS` META tags (`ALL` is the default, `NOARCHIVE` is mostly obsolete).
+- Pages: `Keywords` META tags, along with the `keywords` option of `do_header()` and the `$keywords` parameter of `openHead()`.
+- Unused code: `SITE_URL`, `PAGE_URL`, `SCRIPT_FILE` and `BASE_PATH` constants, `linkScript()`, `rss` and `javascript` options of `do_header()`, `html/jscript/` directory, commented-out visitor counter.
+
+### Fixed
+- Footer: the "Cul-de-Sac" tooltip of the home button was never displayed.
+- `/mahjong/` page: the active button and the title link were those of Recettes; broken flagpedia.net link.
+- `/blason/` page: the coat of arms link now opens in a new tab.
+- `/cocktails/` page: typo in the title.
+
 ## [2026.17] - 2026-12-23
 
 ### Changed

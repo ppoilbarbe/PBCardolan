@@ -2,16 +2,15 @@
 /**
  * mahjong/index.php — Mah-Jong rules and downloads.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 require_once includePath('download.lib.php');
 
-do_header('Quelques informations sur le mah-jong', ['keywords' => 'Mah-Jong,Français']);
+do_header('Quelques informations sur le mah-jong', [
+    'description' => 'Règles du mah-jong traditionnel à quatre joueurs et feuille de calcul des points, à télécharger gratuitement.',
+]);
 ?>
 <body>
-<?php do_page_open('Mah-Jong', 0); ?>
+<?php do_page_open('Mah-Jong', 2); ?>
 <p><img class="Banner" src="/images/banner-mahjong.webp" alt="Mah-Jong"></p>
 
 <p>Pour ceux que le mah-jong intéresse, voici un recueil de quelques règles que
@@ -38,7 +37,7 @@ d'<a href="http://www.mahjongfr.com">Alexis Beuve et Bertrand Le Roy</a>
 avec leur aimable autorisation. Il en va de même pour la feuille de comptage
 des points.<br>
 <i>Note : ce site a disparu et je n'ai pas trouvé de remplaçant.</i></p>
-<p><br>Les drapeaux sont issus de <a src="https://flagpedia.net">flagpedia.net</a></p>
+<p><br>Les drapeaux sont issus de <a href="https://flagpedia.net">flagpedia.net</a></p>
 <?php renderDownloadTable('mahjong_download.txt', 'Download'); ?>
 
 <?php do_footer(); ?>

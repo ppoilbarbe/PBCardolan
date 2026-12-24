@@ -4,11 +4,7 @@ $_BASE_LIB_INC = 1;
 
 // Site-wide path constants derived from the web server environment.
 define('DOC_ROOT',   $_SERVER['DOCUMENT_ROOT']);
-define('SCRIPT_FILE', $_SERVER['SCRIPT_FILENAME']);
-define('BASE_PATH',  '');
 define('SELF_PATH',  $_SERVER['PHP_SELF']);
-define('SITE_URL',   'http://' . $_SERVER['SERVER_NAME']);
-define('PAGE_URL',   SITE_URL . SELF_PATH);
 define('SCRIPT_DIR', dirname(SELF_PATH));
 
 // ---------------------------------------------------------------------------
@@ -141,7 +137,7 @@ function h2($text) { echo "<h2>$text</h2>\n"; }
 
 /**
  * Walks up the directory tree (up to 4 levels) to locate a file by name.
- * Used to resolve CSS and JS paths from deeply nested pages.
+ * Used to resolve CSS paths from deeply nested pages.
  */
 function findAsset($name)
 {
@@ -170,14 +166,6 @@ function linkStylesheet($name)
     $file = absolutePath(strtok($url, '?'));
     if (file_exists($file)) $url .= (strpos($url, '?') === false ? '?' : '&') . 'v=' . filemtime($file);
     writeLine('<LINK rel="stylesheet" href="' . htmlspecialchars($url) . '" type="text/css">');
-}
-
-/**
- * Outputs a <SCRIPT> tag for a JavaScript file inside the jscript/ directory.
- */
-function linkScript($name)
-{
-    writeLine('<SCRIPT LANGUAGE="javascript" src="' . findAsset("jscript/$name") . '"></SCRIPT>');
 }
 
 // ---------------------------------------------------------------------------

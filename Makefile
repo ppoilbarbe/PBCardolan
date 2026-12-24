@@ -56,6 +56,7 @@ venv-update: $(PIXI) ## Met à jour l'environnement pixi (relâche les versions)
 livetest: ## Démarre le serveur PHP local et ouvre le navigateur (détaché)
 	@printf "$(C)Démarrage du serveur PHP sur http://localhost:$(PORT) …$(R)\n"
 	@$(CONDA_RUN) php -S localhost:$(PORT) -t $(WEBROOT) \
+	    -d display_errors=1 -d error_reporting=-1 \
 	    > /tmp/php-site_web.log 2>&1 & \
 	echo $$! > $(PID_FILE)
 	@sleep 1

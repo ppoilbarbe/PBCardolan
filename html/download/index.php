@@ -2,13 +2,12 @@
 /**
  * download/index.php — Home-made programs available for download.
  */
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
 require_once $_SERVER['DOCUMENT_ROOT'] . '/include/site.lib.php';
 require_once includePath('download.lib.php');
 
-do_header('Quelques programmes maison');
+do_header('Quelques programmes maison', [
+    'description' => 'Programmes libres développés à la maison pour Linux, Windows et MacOS, disponibles sur GitHub.',
+]);
 ?>
 <body>
 <?php do_page_open('Programmes', 3); ?>
