@@ -8,6 +8,8 @@ number incremented for each release within that year.
 
 ## [Unreleased]
 
+## [2026.18] - 2026-12-24
+
 ### Added
 - Main pages: `description` META tag, set by the new `description` option of `do_header()`.
 
